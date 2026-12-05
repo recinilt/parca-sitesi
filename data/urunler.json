@@ -150,5 +150,70 @@
     "guncelleme": "2026-12-03",
     "sira": 3,
     "gorsel_turu": "foto"
+  },
+  {
+    "id": "P0004",
+    "slug": "audi-a3-8p-uyumlu-sol-koltuk-yukseklik-ayar-kolu",
+    "baslik": "Audi A3 8P uyumlu sol koltuk yükseklik ayar kolu",
+    "kisa_aciklama": "Kırılan sol ön koltuk yükseklik ayar kolunun yerine, ölçülerek modellenmiş PETG muadil kol. Sıkı oturan soket.",
+    "aciklama": "Audi A3 8P'de sol ön koltuğun yanındaki yükseklik ayar (pompa) kolunun plastik kapağı zamanla kırılır. Bu kol, sağlam bir orijinal kol kumpasla ölçülerek birebir modellendi ve sol tarafa ayna olarak hazırlandı.\n\nKolun içindeki basamaklı soket, metal kola sıkı oturacak şekilde denenip ayarlandı; oynamaz, dingildemez. Soket ağzı ve tüm keskin kenarlar yumuşatıldı, koltuğa bakan yüz koltuğa sürtmeyecek şekilde inceltildi. Malzeme PETG'dir; güneşe ve araç içi ısıya PLA'dan daha dayanıklıdır.\n\nParça siyah renkte gönderilir. Aracınıza uygun boyamayı kaportacıda ya da sprey boyayla kendiniz yaptırabilirsiniz.\n\nMontaj: Kırık kolun kalan parçasını metal koldan çekerek çıkarın. Yeni kolu, kare pencere koltuğa bakacak şekilde metal kola hizalayın ve mandal kare pencereye tık diye oturana kadar bastırın. Sıkı geçme olduğu için ilk takışta biraz kuvvet gerekebilir.",
+    "kategori": "Kol & Düğme",
+    "etiketler": [
+      "koltuk",
+      "yükseklik ayarı",
+      "koltuk kolu",
+      "sol"
+    ],
+    "fiyat": 349,
+    "eski_fiyat": null,
+    "stok": "stokta",
+    "uretim_suresi_gun": 2,
+    "oem_no": [
+      "8P0 881 253"
+    ],
+    "malzeme": "PETG",
+    "renk": "Siyah",
+    "olcu_mm": "149 x 67 x 25",
+    "agirlik_g": 0,
+    "uyumlu": [
+      {
+        "marka": "Audi",
+        "model": "A3",
+        "yil_bas": 2003,
+        "yil_bit": 2012,
+        "kasa": "8P",
+        "not": "Sol ön koltuk, yükseklik ayar kolu"
+      }
+    ],
+    "shopier_url": "",
+    "gorseller": [
+      "img/P0004/1.webp",
+      "img/P0004/2.webp",
+      "img/P0004/3.webp",
+      "img/P0004/4.webp",
+      "img/P0004/5.webp",
+      "img/P0004/6.webp"
+    ],
+    "spin_kare_sayisi": 36,
+    "gorsel_turu": "render",
+    "sss": [
+      {
+        "soru": "Sağ koltuğa olur mu?",
+        "cevap": "Hayır, bu sol koltuk kolu. Sağ koltuk için ayna kol (8P0 881 254) ayrıca satılır."
+      },
+      {
+        "soru": "Volkswagen 3C0 881 253 koluyla aynı mı?",
+        "cevap": "Hayır, 3C0 numaralı parça farklı bir koldur; bu ürün Audi A3 8P yükseklik ayar koluna göre ölçülmüştür."
+      },
+      {
+        "soru": "Orijinal parça mı?",
+        "cevap": "Hayır, orijinal parça değildir. Marka adı yalnızca uyumluluğu belirtmek içindir."
+      }
+    ],
+    "seo_baslik": "Audi A3 8P Sol Koltuk Yükseklik Ayar Kolu (Uyumlu)",
+    "seo_aciklama": "Audi A3 8P ile uyumlu sol ön koltuk yükseklik ayar kolu, OEM 8P0 881 253 muadili. Ölçülerek modellenmiş, sıkı oturan PETG parça.",
+    "guncelleme": "2026-12-05",
+    "taslak": false,
+    "sira": 4
   }
 ]
