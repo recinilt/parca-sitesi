@@ -261,15 +261,33 @@ const FS = {
   async var(yol) { try { await this.dosya(yol); return true; } catch { return false; } },
   async okuMetin(yol) { try { return await (await (await this.dosya(yol)).getFile()).text(); } catch { return null; } },
   async okuBlob(yol) { try { return await (await this.dosya(yol)).getFile(); } catch { return null; } },
+  // Windows'ta antivirüs, OneDrive, GitHub Desktop gibi programlar yeni yazılan dosyayı kısa süre kilitleyebilir;
+  // Chrome bunu InvalidStateError / NoModificationAllowedError olarak bildirir. Tutamakları baştan alıp birkaç kez yeniden dener.
   async yaz(yol, icerik) {
     const [d, a] = this.ayir(yol);
-    const h = await (await this.dizin(d, true)).getFileHandle(a, { create: true });
-    const w = await h.createWritable();
-    await w.write(icerik); await w.close();
+    const GECICI = ["InvalidStateError", "NoModificationAllowedError", "NotReadableError", "AbortError", "UnknownError"];
+    for (let deneme = 1; ; deneme++) {
+      let w = null;
+      try {
+        const h = await (await this.dizin(d, true)).getFileHandle(a, { create: true });
+        w = await h.createWritable();
+        await w.write(icerik); await w.close();
+        return;
+      } catch (e) {
+        if (w) { try { await w.abort(); } catch { /* yok say */ } }
+        if (deneme >= 6 || !GECICI.includes(e.name)) throw new Error(yol + " yazılamadı (" + e.name + ", " + deneme + " deneme): " + e.message);
+        console.warn("Yeniden deneniyor", yol, e.name, deneme);
+        await new Promise((r) => setTimeout(r, 300 * deneme));
+      }
+    }
   },
   async sil(yol) {
     const [d, a] = this.ayir(yol);
-    try { await (await this.dizin(d)).removeEntry(a, { recursive: true }); return true; } catch { return false; }
+    for (let deneme = 1; deneme <= 4; deneme++) {
+      try { await (await this.dizin(d)).removeEntry(a, { recursive: true }); return true; }
+      catch (e) { if (e.name === "NotFoundError" || deneme === 4) return false; await new Promise((r) => setTimeout(r, 300 * deneme)); }
+    }
+    return false;
   },
   async listele(yol) {
     const out = [];
