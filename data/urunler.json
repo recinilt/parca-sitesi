@@ -1,0 +1,154 @@
+[
+  {
+    "id": "P0001",
+    "slug": "fiat-egea-uyumlu-bardak-tutucu-kapagi",
+    "baslik": "Fiat Egea uyumlu bardak tutucu kapağı (ÖRNEK)",
+    "kisa_aciklama": "Kırılan veya kaybolan orta konsol bardak tutucu kapağının yerine, birebir ölçüyle 3D baskı muadil kapak.",
+    "aciklama": "Bu bir örnek üründür; panelden silip kendi ürününüzü ekleyin.\n\nKapak, kumpasla ölçülen orijinal parçaya göre modellenmiş ve menteşe pimleri güçlendirilmiştir. Kabin içi kullanım için PETG ile basılır.\n\nMontaj: eski kapağın menteşe pimlerini çıkarın, yeni kapağı yuvaya oturtup pimleri hafifçe bastırarak takın.",
+    "kategori": "Kapak",
+    "etiketler": [
+      "orta konsol",
+      "bardaklık"
+    ],
+    "fiyat": 249.9,
+    "eski_fiyat": 299.9,
+    "stok": "stokta",
+    "uretim_suresi_gun": 2,
+    "oem_no": [],
+    "malzeme": "PETG",
+    "renk": "Siyah",
+    "olcu_mm": "92 x 78 x 6",
+    "agirlik_g": 24,
+    "uyumlu": [
+      {
+        "marka": "Fiat",
+        "model": "Egea",
+        "yil_bas": 2015,
+        "yil_bit": 2024,
+        "kasa": "Sedan",
+        "not": "Örnek bilgi"
+      },
+      {
+        "marka": "Fiat",
+        "model": "Egea",
+        "yil_bas": 2016,
+        "yil_bit": 2024,
+        "kasa": "Hatchback",
+        "not": "Örnek bilgi"
+      }
+    ],
+    "shopier_url": "",
+    "gorseller": [
+      "img/P0001/1.webp",
+      "img/P0001/2.webp"
+    ],
+    "spin_kare_sayisi": 24,
+    "sss": [
+      {
+        "soru": "Rengi orijinaliyle aynı mı?",
+        "cevap": "Mat siyah basılır; farklı ton isterseniz siparişten önce yazın."
+      },
+      {
+        "soru": "Güneşte deforme olur mu?",
+        "cevap": "PETG, PLA'dan daha yüksek sıcaklığa dayanır; doğrudan güneş alan yerde uzun süre bırakılmamalıdır."
+      }
+    ],
+    "seo_baslik": "Fiat Egea Bardak Tutucu Kapağı (Uyumlu) | 3D Baskı",
+    "seo_aciklama": "Fiat Egea ile uyumlu, PETG malzemeden 3D baskı bardak tutucu kapağı. Birebir ölçü, hızlı kargo.",
+    "guncelleme": "2026-12-05",
+    "sira": 1,
+    "gorsel_turu": "foto"
+  },
+  {
+    "id": "P0002",
+    "slug": "renault-clio-4-uyumlu-torpido-kapak-mandali",
+    "baslik": "Renault Clio 4 uyumlu torpido kapak mandalı (ÖRNEK)",
+    "kisa_aciklama": "Kırılan torpido kapağı kilit dilinin yerine güçlendirilmiş muadil mandal.",
+    "aciklama": "Bu bir örnek üründür; panelden silip kendi ürününüzü ekleyin.\n\nMandal dili orijinaline göre daha kalın kesitle tasarlanmış, darbeye dayanıklı PETG ile basılır.",
+    "kategori": "Klips & Bağlantı",
+    "etiketler": [
+      "torpido",
+      "kilit"
+    ],
+    "fiyat": 179,
+    "eski_fiyat": null,
+    "stok": "uretimde",
+    "uretim_suresi_gun": 4,
+    "oem_no": [],
+    "malzeme": "PETG",
+    "renk": "Siyah",
+    "olcu_mm": "45 x 22 x 12",
+    "agirlik_g": 9,
+    "uyumlu": [
+      {
+        "marka": "Renault",
+        "model": "Clio",
+        "yil_bas": 2013,
+        "yil_bit": 2019,
+        "kasa": "",
+        "not": "Örnek bilgi"
+      }
+    ],
+    "shopier_url": "",
+    "gorseller": [
+      "img/P0002/1.webp"
+    ],
+    "spin_kare_sayisi": 0,
+    "sss": [],
+    "seo_baslik": "",
+    "seo_aciklama": "",
+    "guncelleme": "2026-12-04",
+    "sira": 2,
+    "gorsel_turu": "foto"
+  },
+  {
+    "id": "P0003",
+    "slug": "volkswagen-golf-uyumlu-koltuk-ayar-kolu",
+    "baslik": "Volkswagen Golf uyumlu koltuk ayar kolu (ÖRNEK)",
+    "kisa_aciklama": "Kırılan koltuk ileri-geri ayar kolu için sağlam muadil kol.",
+    "aciklama": "Bu bir örnek üründür; panelden silip kendi ürününüzü ekleyin.\n\nKol, PETG ile yüksek dolulukla basılır; yük binen bölgeler kalınlaştırılmıştır.",
+    "kategori": "Kol & Düğme",
+    "etiketler": [
+      "koltuk"
+    ],
+    "fiyat": 329,
+    "eski_fiyat": null,
+    "stok": "uretimde",
+    "uretim_suresi_gun": 5,
+    "oem_no": [],
+    "malzeme": "PETG",
+    "renk": "Siyah",
+    "olcu_mm": "",
+    "agirlik_g": 0,
+    "uyumlu": [
+      {
+        "marka": "Volkswagen",
+        "model": "Golf",
+        "yil_bas": 2013,
+        "yil_bit": 2020,
+        "kasa": "",
+        "not": "Örnek bilgi"
+      },
+      {
+        "marka": "Fiat",
+        "model": "Egea",
+        "yil_bas": 2018,
+        "yil_bit": 2020,
+        "kasa": "",
+        "not": "Örnek: çoklu araç"
+      }
+    ],
+    "shopier_url": "",
+    "gorseller": [
+      "img/P0003/1.webp",
+      "img/P0003/2.webp"
+    ],
+    "spin_kare_sayisi": 0,
+    "sss": [],
+    "seo_baslik": "",
+    "seo_aciklama": "",
+    "guncelleme": "2026-12-03",
+    "sira": 3,
+    "gorsel_turu": "foto"
+  }
+]

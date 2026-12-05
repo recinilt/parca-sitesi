@@ -1,0 +1,45 @@
+# main dalına her push'ta siteyi Namecheap'e FTPS ile yükler.
+# Kurulum README.md › "Namecheap'e geçiş" bölümünde. NAMECHEAP_AKTIF değişkeni "true" olmadıkça çalışmaz.
+# exclude listesini yonetim.html'deki YAYIN_HARIC_DOSYA ile aynı tutun.
+name: Namecheap'e yayınla
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: namecheap-yayin
+  cancel-in-progress: false
+
+jobs:
+  yayinla:
+    if: ${{ vars.NAMECHEAP_AKTIF == 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kodu al
+        uses: actions/checkout@v7
+
+      - name: Dosyaları FTPS ile yükle (yalnız değişenler)
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_SUNUCU }}
+          username: ${{ secrets.FTP_KULLANICI }}
+          password: ${{ secrets.FTP_SIFRE }}
+          protocol: ftps
+          server-dir: ${{ vars.FTP_KLASOR || './public_html/' }}
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            README.md
+            yonetim.html
+            assets/uretici.js
+            assets/zip.js
+            **/*.zip
+            .gitignore
+            .nojekyll
+            data/urunler.json
+            data/ayarlar.json
+            data/araclar.json
+            data/uretilen.json

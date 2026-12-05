@@ -1,0 +1,251 @@
+[
+ {
+  "marka": "Audi",
+  "modeller": [
+   "A3",
+   "A4",
+   "A6",
+   "Q3",
+   "Q5"
+  ]
+ },
+ {
+  "marka": "BMW",
+  "modeller": [
+   "1 Serisi",
+   "3 Serisi",
+   "5 Serisi",
+   "X1",
+   "X3"
+  ]
+ },
+ {
+  "marka": "Chevrolet",
+  "modeller": [
+   "Aveo",
+   "Cruze",
+   "Captiva"
+  ]
+ },
+ {
+  "marka": "Citroen",
+  "modeller": [
+   "Berlingo",
+   "C3",
+   "C4",
+   "C-Elysee",
+   "C5 Aircross"
+  ]
+ },
+ {
+  "marka": "Dacia",
+  "modeller": [
+   "Duster",
+   "Jogger",
+   "Logan",
+   "Sandero"
+  ]
+ },
+ {
+  "marka": "Fiat",
+  "modeller": [
+   "Albea",
+   "Doblo",
+   "Egea",
+   "Fiorino",
+   "Linea",
+   "Palio",
+   "Punto",
+   "Siena"
+  ]
+ },
+ {
+  "marka": "Ford",
+  "modeller": [
+   "Connect",
+   "Courier",
+   "Fiesta",
+   "Focus",
+   "Kuga",
+   "Mondeo",
+   "Puma",
+   "Ranger",
+   "Transit"
+  ]
+ },
+ {
+  "marka": "Honda",
+  "modeller": [
+   "City",
+   "Civic",
+   "CR-V",
+   "Jazz"
+  ]
+ },
+ {
+  "marka": "Hyundai",
+  "modeller": [
+   "Accent",
+   "Bayon",
+   "Elantra",
+   "Getz",
+   "i10",
+   "i20",
+   "i30",
+   "Tucson"
+  ]
+ },
+ {
+  "marka": "Isuzu",
+  "modeller": [
+   "D-Max"
+  ]
+ },
+ {
+  "marka": "Kia",
+  "modeller": [
+   "Ceed",
+   "Picanto",
+   "Rio",
+   "Sportage",
+   "Stonic"
+  ]
+ },
+ {
+  "marka": "Mazda",
+  "modeller": [
+   "3",
+   "CX-5"
+  ]
+ },
+ {
+  "marka": "Mercedes-Benz",
+  "modeller": [
+   "A Serisi",
+   "C Serisi",
+   "E Serisi",
+   "Sprinter",
+   "Vito"
+  ]
+ },
+ {
+  "marka": "Mitsubishi",
+  "modeller": [
+   "L200",
+   "Lancer"
+  ]
+ },
+ {
+  "marka": "Nissan",
+  "modeller": [
+   "Juke",
+   "Micra",
+   "Navara",
+   "Qashqai"
+  ]
+ },
+ {
+  "marka": "Opel",
+  "modeller": [
+   "Astra",
+   "Combo",
+   "Corsa",
+   "Crossland",
+   "Insignia",
+   "Mokka"
+  ]
+ },
+ {
+  "marka": "Peugeot",
+  "modeller": [
+   "2008",
+   "208",
+   "3008",
+   "301",
+   "308",
+   "Partner",
+   "Rifter"
+  ]
+ },
+ {
+  "marka": "Renault",
+  "modeller": [
+   "Captur",
+   "Clio",
+   "Fluence",
+   "Kangoo",
+   "Megane",
+   "Symbol",
+   "Taliant"
+  ]
+ },
+ {
+  "marka": "Seat",
+  "modeller": [
+   "Ibiza",
+   "Leon"
+  ]
+ },
+ {
+  "marka": "Skoda",
+  "modeller": [
+   "Fabia",
+   "Kamiq",
+   "Octavia",
+   "Superb"
+  ]
+ },
+ {
+  "marka": "Suzuki",
+  "modeller": [
+   "Swift",
+   "Vitara"
+  ]
+ },
+ {
+  "marka": "Tofaş",
+  "modeller": [
+   "Doğan",
+   "Kartal",
+   "Şahin"
+  ]
+ },
+ {
+  "marka": "Togg",
+  "modeller": [
+   "T10X"
+  ]
+ },
+ {
+  "marka": "Toyota",
+  "modeller": [
+   "Auris",
+   "Corolla",
+   "C-HR",
+   "Hilux",
+   "Yaris"
+  ]
+ },
+ {
+  "marka": "Volkswagen",
+  "modeller": [
+   "Caddy",
+   "Golf",
+   "Jetta",
+   "Passat",
+   "Polo",
+   "T-Roc",
+   "Tiguan",
+   "Transporter"
+  ]
+ },
+ {
+  "marka": "Volvo",
+  "modeller": [
+   "S60",
+   "S90",
+   "XC60",
+   "XC90"
+  ]
+ }
+]
